@@ -1,16 +1,35 @@
-## Hi there 👋
+# 🎮 JUNINHO-O-PRO
 
-<!--
-**juninho-o-pro/juninho-o-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CREATE. PLAY. REPEAT.
 
-Here are some ideas to get you started:
+Welcome to the official GitHub of **JUNINHO-O-PRO**!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An independent game studio focused on game development, programming, creative projects and digital experiences.
+
+## 🚀 About Us
+
+We create games, explore new ideas and develop original projects.
+
+## 🎯 What We Do
+
+- 🎮 Indie Game Development
+- 💻 Programming
+- 🎨 Game Design
+- 🧪 Experimental Projects
+- 🌌 Creative Digital Experiences
+
+## 🌐 Find Us
+
+- 🎮 [itch.io](https://juninho-o-pro.itch.io/)
+- ▶️ [YouTube](https://www.youtube.com/@junim_prgramador)
+
+## 💜 Our Mission
+
+Turning ideas into games and creativity into experiences.
+
+---
+
+<p align="center">
+  <strong>JUNINHO-O-PRO</strong><br>
+  CREATE. PLAY. REPEAT.
+</p>
